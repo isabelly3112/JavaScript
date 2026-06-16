@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #1a1a1a;
+  color: #fff;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  transition: 0.3s;
+}
+
+header {
+  background: #262626;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  border: 1px solid #444;
+}
+
+h1 {
+  color: 	#FF1493;
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+
+/* BOTÕES */
+.btn-principal {
+  background: 	#FF1493;
+  color: #000;
+  border: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  text-transform: uppercase;
+  margin-top: 20px;
+}
+
+.btn-principal:hover {
+  background: 	#FF69B4;
+}
+
+.btn-vel {
+  background: #444;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  flex: 1;
+  margin: 2px;
+  font-weight: bold;
+}
+
+.btn-vel:hover {
+  background: #555;
+}
+
+/* CARDS */
+.painel-motores {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card-motor {
+  background: #262626;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  border-top: 8px solid #444;
+  transition: 0.3s;
+  border-left: 1px solid #333;
+  border-right: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.visual-motor {
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 60px;
+}
+
+.controles {
+  display: flex;
+  margin-top: 15px;
+}
+
+/* ANIMAÇÕES */
+@keyframes girar {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.engrenagem {
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.v1 {
+  animation: girar 3s linear infinite;
+}
+
+.v2 {
+  animation: girar 1s linear infinite;
+}
+
+.v3 {
+  animation: girar 0.3s linear infinite;
+  color: #ffcc00;
+}
+
+/* CLASSES DE ESTADO (Usadas no JS) */
+.alerta-v3 {
+  border-top-color: #ffcc00 !important;
+  background-color: #332d00 !important;
+}
+
+.sobrecarga {
+  border-top-color: #ff0000 !important;
+  background-color: #330000 !important;
+  animation: tremer 0.1s infinite;
+}
+
+@keyframes tremer {
+  0% {
+    transform: translate(1px, 1px);
+  }
+
+  50% {
+    transform: translate(-1px, -1px);
+  }
+
+  100% {
+    transform: translate(1px, -1px);
+  }
+}

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <main class="container" id="tela-principal">
+    <header>
+      <h1>PAINEL DE CONTROLE T-2000</h1>
+      <div class="monitor-global">
+        <p>STATUS: <span id="status-sistema">AGUARDANDO ATIVAÇÃO</span></p>
+        <div class="progresso-container">
+          <label>DESGASTE TOTAL:</label>
+
+          <span id="porcentagem-desgaste">0%</span>
+        </div>
+      </div>
+      <button id="btn-ativar" class="btn-principal">ATIVAR SISTEMA</button>
+    </header>
+
+    <section class="painel-motores">
+      <article class="card-motor" id="card-m1">
+        <h3>MOTOR ALPHA-01</h3>
+        <div class="visual-motor">
+          <div id="engrenagem-m1" class="engrenagem">⚙️</div>
+        </div>
+        <div class="controles">
+          <button class="btn-vel" onclick="ajustarVelocidade('m1', 0)">OFF</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m1', 1)">V1</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m1', 2)">V2</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m1', 3)">V3</button>
+        </div>
+      </article>
+
+      <article class="card-motor" id="card-m2">
+        <h3>MOTOR BETA-02</h3>
+        <div class="visual-motor">
+          <div id="engrenagem-m2" class="engrenagem">⚙️</div>
+        </div>
+        <div class="controles">
+          <button class="btn-vel" onclick="ajustarVelocidade('m2', 0)">OFF</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m2', 1)">V1</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m2', 2)">V2</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m2', 3)">V3</button>
+        </div>
+      </article>
+
+      <article class="card-motor" id="card-m3">
+        <h3>MOTOR GAMMA-03</h3>
+        <div class="visual-motor">
+          <div id="engrenagem-m3" class="engrenagem">⚙️</div>
+        </div>
+        <div class="controles">
+          <button class="btn-vel" onclick="ajustarVelocidade('m3', 0)">OFF</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m3', 1)">V1</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m3', 2)">V2</button>
+          <button class="btn-vel" onclick="ajustarVelocidade('m3', 3)">V3</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

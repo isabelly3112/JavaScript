@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+        //Faça um exemplo para imprimir nomes que sejam palíndromos (que são iguais de traz para frente)
+
+    let listaNomes = ["Ana", "Carlos", "Radar", "Beatriz", "Ovo", "Javascript", "Arara"];
+
+    for (let i = 0; i < listaNomes.length; i++) {
+        let nomeOriginal = listaNomes[i].toLowerCase();
+        let nomeInvertido = nomeOriginal.split("").reverse().join("");
+
+        if (nomeOriginal === nomeInvertido) {
+            console.log("Palíndromo encontrado: " + listaNomes[i]);
+        }
+    }
+    </script>
+</body>
+</html>

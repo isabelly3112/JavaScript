@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <!--Bloco JavaScript-->
+    <script>
+        let nomes = [];
+
+        //Carregado os nomes no array
+        for (let i = 0; i < 5; i++) {
+            let nome = prompt("Digite o nome " + (i + 1) + ":");
+            nomes.push(nome);
+        }
+
+        console.log("Nomes digitados:");
+
+        //Carrega os nomes na console
+        for(let i = 0 ; i < nomes.length; i++) {
+            console.log(nomes[i]);
+            alert("Nome: " + (i + 1) + ": " + nomes[1]);
+        }
+       
+    </script>
+</body>
+</html>

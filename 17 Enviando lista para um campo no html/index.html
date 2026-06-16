@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Campo de Integração-->
+    
+    <h2>Nomes digitados</h2>
+
+    <ul id="listaNomes"></ul>
+
+    <select id="listaNomes"></select>
+
+    <!-- Bloco JavaScript-->
+
+    <script>
+        let nomes =[];
+
+        //Entrada de dados 
+        for (let i = 0; i < 3; i++) {
+            let nome = prompt("Digite o nome " + (i + 1) + ":");
+            nomes.push(nome);
+        }
+
+        //Exibir na Tela 
+        
+        let lista = document.getElementById("listaNomes");
+
+        for (let i = 0; i < nomes.length; i++) {
+            let item = document.createElement("li");
+            item.innerText = nomes[i];
+            lista.appendChild(item);
+        }
+
+        //Preencher o select 
+        let select = document.getElementById("listaNomesSelect");
+
+        for (i = 0; i < nomes.length; i++) {
+            let option = document.createElement("option");
+            option.innerText = nomes[i];
+            select.appendChild(option);
+        }
+    </script>
+</body>
+</html>

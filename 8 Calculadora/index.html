@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - JavaScript</title>
+</head>
+<body>
+    
+    <script>
+
+        // Solicita a opcao do menu
+        let opcao = prompt(
+            "Escolha a opção:\n" +
+            "1 - Somar\n" +
+            "2 - Subitrair\n" +
+            "3 - Multiplicar\n" +
+            "4 - Dividir\n" 
+            
+    );
+
+        // Solicitar os números
+        let num1 = Number(prompt("Digite o primeiro número:"));
+        let num2 = Number(prompt("Digite o segundo número:"));
+
+        let resultado;
+
+        // Estrutura de decisão
+        switch (opcao) {
+        case "1":
+            resultado = num1 + num2;
+            alert("Resultado da soma: " + resultado);
+            break;
+            
+        case "2":
+            resultado = num1 - num2;
+            alert("Resultado da subtração: " + resultado);
+            break;
+            
+        case "3":
+            resultado = num1 * num2;
+            alert("Resultado da multiplicação: " + resultado);
+            break;
+        
+        case "4":
+            if (num2 !== 0) {
+            resultado = num1 / num2;
+            alert("Resultado da divisão: " + resultado);
+            } else {
+            alert("Erro: divisão por zero não é permitida,");
+            }
+            break;
+
+        default:
+            alert("Opção inválida");
+        }
+    </script>
+</body>
+</html>
